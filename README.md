@@ -1,17 +1,64 @@
-# oytra_assignment_app
+# Oytra Internal App Assignment
 
-A new Flutter project.
+## 📱 Features
 
-## Getting Started
+### 1. Product Listing
 
-This project is a starting point for a Flutter application.
+* Fetches products from Firebase Firestore
+* Displays name, price, and MOQ
 
-A few resources to get you started if this is your first Flutter project:
+### 2. Order System
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Select product and enter quantity
+* MOQ validation implemented
+* Customer type logic:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+  * Dealer → 10% discount
+  * Retail → normal price
+* Total price calculation
+
+### 3. Barcode Scanner
+
+* Integrated using mobile_scanner
+* Logic:
+
+  * Even ending digit → Valid
+  * Odd ending digit → Invalid
+
+---
+
+## 🛠️ Tech Stack
+
+* Flutter
+* Firebase Firestore
+* Mobile Scanner
+
+---
+
+## ⚙️ Approach
+
+* Built modular structure (models, services, screens)
+* Used Firebase as backend for real-time data
+* Focused on clean UI and functional flow
+
+---
+
+## ⚠️ Challenges Faced
+
+* Firebase setup and configuration
+* Handling mobile_scanner API changes
+* Managing async data with FutureBuilder
+
+---
+
+## 🚀 Improvements
+
+* Better UI/UX
+* Add authentication
+* Store order history
+* Improve barcode accuracy
+
+---
+
+## 📹 Demo
+](https://drive.google.com/drive/folders/1hPxaSdMdPc8oqbFCLpY298nnivHGsyMl)
